@@ -1,0 +1,64 @@
+ticker,sector
+AAPL,Technology
+ABBV,Healthcare
+ADBE,Technology
+AMD,Technology
+AMZN,Consumer Cyclical
+AVGO,Technology
+BAC,Financial Services
+BWXT,Industrials
+CEG,Utilities
+CLS,Technology
+COST,Consumer Defensive
+CRM,Technology
+CRML,Basic Materials
+CSCO,Technology
+D,Utilities
+DELL,Technology
+DUK,Utilities
+ETR,Utilities
+GEV,Industrials
+GOOGL,Communication Services
+HD,Consumer Cyclical
+HPE,Technology
+IBM,Technology
+INTC,Technology
+JNJ,Healthcare
+JPM,Financial Services
+KO,Consumer Defensive
+LLY,Healthcare
+LMT,Industrials
+MA,Financial Services
+META,Communication Services
+MP,Basic Materials
+MRVL,Technology
+MSFT,Technology
+MU,Technology
+NEE,Utilities
+NFLX,Communication Services
+NNE,Industrials
+NOW,Technology
+NVDA,Technology
+OKLO,Utilities
+ORCL,Technology
+PEG,Utilities
+PEP,Consumer Defensive
+PFE,Healthcare
+PG,Consumer Defensive
+PNW,Utilities
+SMCI,Technology
+SMR,Industrials
+SNDK,Technology
+SO,Utilities
+SRE,Utilities
+TLN,Utilities
+TSLA,Consumer Cyclical
+TSM,Technology
+UNH,Healthcare
+USAR,Basic Materials
+UUUU,Energy
+V,Financial Services
+VRT,Industrials
+VST,Utilities
+WEC,Utilities
+XOM,Energy

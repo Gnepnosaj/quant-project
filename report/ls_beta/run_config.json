@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2025-11-13T00:45:27.110934+00:00",
+  "data_file": "C:\\Users\\K2301\\Desktop\\quant\\quant-project\\data\\prices.parquet",
+  "start": "2018-01-01",
+  "end": "2025-01-01",
+  "lookback_months": 12.0,
+  "top_n": 20,
+  "bottom_n": 20,
+  "costs_bps": 20.0,
+  "borrow_cost_bps": 30.0,
+  "long_only": false,
+  "long_short": true,
+  "cap": 0.03,
+  "gross": 1.0,
+  "gross_max": 1.5,
+  "risk": {
+    "loss_limit_bps": 100,
+    "lookback_vol": 21,
+    "target_vol": 0.15,
+    "max_leverage": 2.0
+  },
+  "liquidity_filter": {
+    "min_price": 0.0,
+    "min_dollar_vol": 0.0,
+    "dv_window": 20
+  },
+  "beta_neutral": true,
+  "beta_proxy": "SPY",
+  "beta_window": 252,
+  "rows": 1761,
+  "assets": 55,
+  "stats": {
+    "CAGR": -0.050942524201557426,
+    "Vol": 0.12651267723887916,
+    "Sharpe": -0.3499691894220652,
+    "MaxDD": -0.42089184750762865,
+    "Calmar": -0.12103471355698828,
+    "WinRate": 0.3986371379897785,
+    "AvgTurnover": 0.19414542171977772,
+    "TripsLossLimit": 156,
+    "AvgBeta": 0.008929970372508136
+  },
+  "avg_gross": 1.290288847976956,
+  "avg_net": -0.05593385136374528,
+  "sector_neutral": false,
+  "exposures_csv": null
+}

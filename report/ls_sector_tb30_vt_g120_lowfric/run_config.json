@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2025-11-13T01:26:09.848828+00:00",
+  "data_file": "C:\\Users\\K2301\\Desktop\\quant\\quant-project\\data\\prices.parquet",
+  "start": "2018-01-01",
+  "end": "2025-01-01",
+  "lookback_months": 12.0,
+  "top_n": 30,
+  "bottom_n": 30,
+  "costs_bps": 10.0,
+  "borrow_cost_bps": 10.0,
+  "long_only": false,
+  "long_short": true,
+  "cap": 0.02,
+  "gross": 1.2,
+  "gross_max": 1.2,
+  "risk": {
+    "loss_limit_bps": 100000.0,
+    "lookback_vol": 21,
+    "target_vol": 0.12,
+    "max_leverage": 1.5
+  },
+  "liquidity_filter": {
+    "min_price": 0.0,
+    "min_dollar_vol": 0.0,
+    "dv_window": 20
+  },
+  "beta_neutral": false,
+  "beta_proxy": null,
+  "beta_window": null,
+  "rows": 1761,
+  "assets": 55,
+  "stats": {
+    "CAGR": 0.018881706870515158,
+    "Vol": 0.06400875980705108,
+    "Sharpe": 0.3242731013628703,
+    "MaxDD": -0.14232680257036934,
+    "Calmar": 0.13266444920786896,
+    "WinRate": 0.43611584327086883,
+    "AvgTurnover": 0.014211957363427641,
+    "TripsLossLimit": 0
+  },
+  "avg_gross": 1.014650766609881,
+  "avg_net": -4.2147574470836835e-17,
+  "sector_neutral": true,
+  "exposures_csv": "report\\ls_sector_tb30_vt_g120_lowfric\\exposures.csv"
+}
